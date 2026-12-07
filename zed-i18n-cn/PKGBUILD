@@ -1,7 +1,7 @@
 # Maintainer: wind_mask <YOU KONW WHO>
 
 pkgname="zed-i18n-cn"
-pkgver=1.28.1
+pkgver=1.31.0
 pkgrel=1
 pkgdesc="Localization toolkit for Zed editor — extract, translate, and build multilingual releases"
 arch=('x86_64' 'aarch64')
@@ -12,8 +12,8 @@ conflicts=("zed")
 depends=('hicolor-icon-theme' 'zlib' 'alsa-lib' 'glib2' 'glibc' 'libxkbcommon' 'libbsd' 'libmd' 'libxcb' 'util-linux-libs' 'libffi')
 source_x86_64=("$pkgname-$pkgver.tar.gz::${url}/releases/download/v${pkgver}-i18n.1/zed-i18n-linux-x86_64.tar.gz")
 source_aarch64=("$pkgname-$pkgver.tar.gz::${url}/releases/download/v${pkgver}-i18n.1/zed-i18n-linux-aarch64.tar.gz")
-b2sums_x86_64=('66c5a7df18dcba53c6192c8c33f613e1f3241dc3b4256d7d424f76670f26d8be08a7281a06d91572b66f2e387d86413eadb4cab9969c0e1d554bd0300e916cb0')
-b2sums_aarch64=('66c5a7df18dcba53c6192c8c33f613e1f3241dc3b4256d7d424f76670f26d8be08a7281a06d91572b66f2e387d86413eadb4cab9969c0e1d554bd0300e916cb0')
+b2sums_x86_64=('f96a2dff6cb45dd394727243dabf0affea8bf92734d72e45b03e6176dd4ec9b534bac5e60291af1057c66a1b660a02dc3b22e660991725e74946c787e0cad2e3')
+b2sums_aarch64=('f96a2dff6cb45dd394727243dabf0affea8bf92734d72e45b03e6176dd4ec9b534bac5e60291af1057c66a1b660a02dc3b22e660991725e74946c787e0cad2e3')
 # 解压源码包
 prepare() {
   tar -xzf "$pkgname-$pkgver.tar.gz"
