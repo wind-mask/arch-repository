@@ -1,6 +1,6 @@
 pkgbase = zed-i18n-cn
 	pkgdesc = Localization toolkit for Zed editor — extract, translate, and build multilingual releases
-	pkgver = 1.25.3
+	pkgver = 1.31.0
 	pkgrel = 1
 	url = https://github.com/LI-NA/zed-i18n
 	arch = x86_64
@@ -20,9 +20,9 @@ pkgbase = zed-i18n-cn
 	provides = zed
 	conflicts = zed
 	options = !debug
-	source_x86_64 = zed-i18n-cn-1.25.3.tar.gz::https://github.com/LI-NA/zed-i18n/releases/download/v1.25.3-i18n.1/zed-i18n-linux-x86_64.tar.gz
-	b2sums_x86_64 = 66c5a7df18dcba53c6192c8c33f613e1f3241dc3b4256d7d424f76670f26d8be08a7281a06d91572b66f2e387d86413eadb4cab9969c0e1d554bd0300e916cb0
-	source_aarch64 = zed-i18n-cn-1.25.3.tar.gz::https://github.com/LI-NA/zed-i18n/releases/download/v1.25.3-i18n.1/zed-i18n-linux-aarch64.tar.gz
-	b2sums_aarch64 = 66c5a7df18dcba53c6192c8c33f613e1f3241dc3b4256d7d424f76670f26d8be08a7281a06d91572b66f2e387d86413eadb4cab9969c0e1d554bd0300e916cb0
+	source_x86_64 = zed-i18n-cn-1.31.0.tar.gz::https://github.com/LI-NA/zed-i18n/releases/download/v1.31.0-i18n.1/zed-i18n-linux-x86_64.tar.gz
+	b2sums_x86_64 = f96a2dff6cb45dd394727243dabf0affea8bf92734d72e45b03e6176dd4ec9b534bac5e60291af1057c66a1b660a02dc3b22e660991725e74946c787e0cad2e3
+	source_aarch64 = zed-i18n-cn-1.31.0.tar.gz::https://github.com/LI-NA/zed-i18n/releases/download/v1.31.0-i18n.1/zed-i18n-linux-aarch64.tar.gz
+	b2sums_aarch64 = f96a2dff6cb45dd394727243dabf0affea8bf92734d72e45b03e6176dd4ec9b534bac5e60291af1057c66a1b660a02dc3b22e660991725e74946c787e0cad2e3
 
 pkgname = zed-i18n-cn
