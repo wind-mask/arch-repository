@@ -3,16 +3,16 @@ pkgname=papr-bin
 _pkgname=papr
 provides=('papr')
 conflicts=('papr')
-pkgver=0.16.1
+pkgver=0.20.0
 pkgrel=1
 pkgdesc="A fast, native RSS reader — plus an agent-facing CLI so your AI agent can read, search and triage your feeds from the shell."
 arch=('x86_64')
-url="https://github.com/l0ng-ai/${_pkgname}"
+url="https://github.com/AmintaCCCP/${_pkgname}"
 license=('MIT')
 depends=('cairo'  'gdk-pixbuf2' 'glib2' 'gtk3' 'hicolor-icon-theme' 'webkit2gtk-4.1' 'libsoup3' 'libxcb' 'glibc' 'gcc-libs')
 options=('!strip' '!debug')
 source_x86_64=("${url}/releases/download/v${pkgver//_/-}/${_pkgname}_${pkgver}_amd64.deb")
-sha256sums_x86_64=('d99086f502377619e164495efeb3eef9a36518f705c2dc6aa7f8d33dd2599074')
+sha256sums_x86_64=('1bd08b9a9272ff117bce6a59315b8354797782fbe978609bdda6407efc488c7a')
 package() {
   # Extract package data
   tar -xvf data.tar.gz -C "${pkgdir}"
