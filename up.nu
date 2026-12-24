@@ -40,7 +40,7 @@ def main [] {
 # 获取 github 参考的latest release的name（非tag name）
 export def gh_latest_release [
   user_repo: string,
-  field = "name" :string
+  field: string = "name"
 ]: any -> string { # nu-lint-ignore: kebab_case_commands
   try {
   let v_name = (gh api repos/($user_repo)/releases/latest | from json| get --optional $field)
