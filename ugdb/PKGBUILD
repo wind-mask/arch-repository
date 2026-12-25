@@ -10,7 +10,7 @@ license=('MIT')
 depends=('gdb' 'oniguruma')
 makedepends=('cargo')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/ftilde/$pkgname/archive/$pkgver.tar.gz")
-sha512sums=('69e4813b0f4afa1993cb84ff156a6c0ccafb6f8c10ad0c77e592fe93f3c0e843ac034b6e82ad2719483f1c896cfee20fa95c1f4cf6be0895124f77316991b258')
+sha512sums=('dda7bb2f96514f90a295666fbdf78cabd36b1af872bb641c82b4514a51ee95be560309c57601ecdecc71735e57cd64c26dff7fac65b10ca695436bafdc2856f8')
 options=('!strip') #Required to print helpful backtraces in case of crashes
 build() {
   cd "$pkgname-$pkgver"

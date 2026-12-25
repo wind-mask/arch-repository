@@ -12,8 +12,8 @@ conflicts=("zed")
 depends=('hicolor-icon-theme' 'zlib' 'alsa-lib' 'glib2' 'glibc' 'libxkbcommon' 'libbsd' 'libmd' 'libxcb' 'util-linux-libs' 'libffi')
 source_x86_64=("$pkgname-$pkgver.tar.gz::${url}/releases/download/v${pkgver}-i18n.1/zed-i18n-linux-x86_64.tar.gz")
 source_aarch64=("$pkgname-$pkgver.tar.gz::${url}/releases/download/v${pkgver}-i18n.1/zed-i18n-linux-aarch64.tar.gz")
-b2sums_x86_64=('f96a2dff6cb45dd394727243dabf0affea8bf92734d72e45b03e6176dd4ec9b534bac5e60291af1057c66a1b660a02dc3b22e660991725e74946c787e0cad2e3')
-b2sums_aarch64=('f96a2dff6cb45dd394727243dabf0affea8bf92734d72e45b03e6176dd4ec9b534bac5e60291af1057c66a1b660a02dc3b22e660991725e74946c787e0cad2e3')
+b2sums_x86_64=('6646e4cc8fb9da7143e90bdc6d7ce6960f527277bceea276a11ead8374ebb0c2fa9060e60214351c8e01aad4ef518b984663442f20d2d80ecee2eb5fb18ec529')
+b2sums_aarch64=('6646e4cc8fb9da7143e90bdc6d7ce6960f527277bceea276a11ead8374ebb0c2fa9060e60214351c8e01aad4ef518b984663442f20d2d80ecee2eb5fb18ec529')
 # 解压源码包
 prepare() {
   tar -xzf "$pkgname-$pkgver.tar.gz"
