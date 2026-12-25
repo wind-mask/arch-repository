@@ -1,8 +1,8 @@
 pkgbase = papr-bin
 	pkgdesc = A fast, native RSS reader — plus an agent-facing CLI so your AI agent can read, search and triage your feeds from the shell.
-	pkgver = 0.15.0
+	pkgver = 0.21.0
 	pkgrel = 1
-	url = https://github.com/l0ng-ai/papr
+	url = https://github.com/AmintaCCCP/papr
 	arch = x86_64
 	license = MIT
 	depends = cairo
@@ -19,7 +19,7 @@ pkgbase = papr-bin
 	conflicts = papr
 	options = !strip
 	options = !debug
-	source_x86_64 = https://github.com/l0ng-ai/papr/releases/download/v0.15.0/papr_0.15.0_amd64.deb
-	sha256sums_x86_64 = 5114da0b6929dc94d30f6ab111284bc1d4c7e8546b253893a387d5f5566bfb00
+	source_x86_64 = https://github.com/AmintaCCCP/papr/releases/download/v0.21.0/papr_0.21.0_amd64.deb
+	sha256sums_x86_64 = 36c9a27a235e4394aa6dc31bf16bcd7ff3ecaae434bd8dd224e6fc3a3c974872
 
 pkgname = papr-bin
